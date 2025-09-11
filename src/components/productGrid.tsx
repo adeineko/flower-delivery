@@ -8,7 +8,7 @@ type Props = {
 function ProductGrid({ products }: Props) {
   if (!products.length) {
     return (
-      <div className="text-center text-default-500 py-10">
+      <div className="text-center text-default-500">
         No products in this shop.
       </div>
     );

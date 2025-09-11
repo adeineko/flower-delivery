@@ -24,7 +24,7 @@ export function Sort() {
   const [dir, setDir] = React.useState<"asc" | "desc">("desc");
 
   return (
-    <div className="flex items-center gap-3 pb-7">
+    <div className="flex items-center gap-3 p-2">
       <Dropdown>
         <DropdownTrigger>
           <Button variant="flat" radius="lg">

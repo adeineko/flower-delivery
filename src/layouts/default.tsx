@@ -1,6 +1,7 @@
 import { Link } from "@heroui/link";
-
 import { Navbar } from "@/components/navbar";
+import { SideMenu } from "@/components/sideMenu";
+import { Sort } from "@/components/sort";
 
 export default function DefaultLayout({
   children,
@@ -10,9 +11,15 @@ export default function DefaultLayout({
   return (
     <div className="relative flex flex-col h-screen">
       <Navbar />
-      <main className="container mx-auto max-w-7xl px-6 flex-grow pt-16">
-        {children}
-      </main>
+      <Sort />
+      <div className="flex items-stretch">
+        <aside className="w-64 shrink-0 pl-2">
+          <SideMenu />
+        </aside>
+        <main className="container mx-auto max-w-7xl px-6 flex-grow">
+          {children}
+        </main>
+      </div>
       <footer className="w-full flex items-center justify-center py-3">
         <Link
           isExternal
